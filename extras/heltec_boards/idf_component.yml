@@ -1,0 +1,14 @@
+version: 0.1.0
+description: Heltec ESP32 board definitions for ESP Board Manager
+license: MIT
+repository: https://github.com/HelTecAutomation/Heltec_ESP32.git
+repository_info:
+  path: extras/heltec_boards
+targets:
+  - esp32
+  - esp32c3
+  - esp32c6
+  - esp32s3
+dependencies:
+  idf: '>=5.4'
+  espressif/esp_board_manager: '>=0.7.6'

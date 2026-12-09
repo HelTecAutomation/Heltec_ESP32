@@ -1,0 +1,5 @@
+board: heltec_wireless_mini_shell
+chip: esp32c3
+version: 1.0.0
+description: Heltec Wireless Mini Shell (HT-CT62) with SX1262
+manufacturer: Heltec Automation

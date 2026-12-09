@@ -1,0 +1,60 @@
+peripherals:
+  - name: i2c_oled
+    type: i2c
+    role: master
+    init_skip: true
+    config:
+      port: 0
+      pins:
+        sda: 4
+        scl: 15
+      enable_internal_pullup: false
+  - name: gpio_led
+    type: gpio
+    role: io
+    config:
+      pin: 25
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: spi_lora
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 5
+        mosi_io_num: 27
+        miso_io_num: 19
+  - name: gpio_lora_cs
+    type: gpio
+    role: io
+    config:
+      pin: 18
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_reset
+    type: gpio
+    role: io
+    config:
+      pin: 14
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_dio1
+    type: gpio
+    role: io
+    config:
+      pin: 33
+      mode: GPIO_MODE_INPUT
+  - name: gpio_lora_dio0
+    type: gpio
+    role: io
+    config:
+      pin: 26
+      mode: GPIO_MODE_INPUT

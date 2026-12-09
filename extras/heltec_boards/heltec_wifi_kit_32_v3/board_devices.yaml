@@ -1,0 +1,20 @@
+devices:
+  - name: vext_power
+    type: power_ctrl
+    sub_type: gpio
+    init_skip: true
+    peripherals:
+      - gpio_name: gpio_vext
+        active_level: 0
+  - name: oled_ssd1306
+    type: custom
+    chip: ssd1306
+    power_ctrl_device: vext_power
+    config:
+      i2c_addr: 60
+      scl_speed_hz: 100000
+      reset_gpio_num: 21
+      height: 64
+      column_offset: 0
+    peripherals:
+      - name: i2c_oled

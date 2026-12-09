@@ -1,0 +1,5 @@
+board: heltec_capsule_sensor_v3
+chip: esp32s3
+version: 1.0.0
+description: Heltec Capsule Sensor V3 with SX1262 and GNSS connector
+manufacturer: Heltec Automation

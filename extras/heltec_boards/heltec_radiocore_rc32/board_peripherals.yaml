@@ -1,0 +1,22 @@
+peripherals:
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: gpio_vext
+    type: gpio
+    role: io
+    config:
+      pin: 3
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_adc_enable
+    type: gpio
+    role: io
+    config:
+      pin: 15
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0

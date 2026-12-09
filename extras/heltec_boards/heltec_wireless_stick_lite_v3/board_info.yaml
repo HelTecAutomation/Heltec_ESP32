@@ -1,0 +1,5 @@
+board: heltec_wireless_stick_lite_v3
+chip: esp32s3
+version: 1.0.0
+description: Heltec Wireless Stick Lite V3 with SX1262, Vext, LED and PRG
+manufacturer: Heltec Automation

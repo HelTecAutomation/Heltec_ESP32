@@ -1,0 +1,5 @@
+board: heltec_wireless_shell
+chip: esp32
+version: 1.0.0
+description: Heltec Wireless Shell V1 with SX1276 and Vext
+manufacturer: Heltec Automation

@@ -64,6 +64,7 @@ A detailed step by step instructions to execute some examples available here:
 
 ## Relevant Resources
 
+- [ESP-IDF / ESP Board Manager board package](extras/heltec_boards/README.md)
 - [WiFi Kit 32](https://resource.heltec.cn/download/WiFi_Kit_32)
 
 - [WiFi LoRa 32](https://resource.heltec.cn/download/WiFi_LoRa_32)
@@ -173,6 +174,7 @@ Please make sure use a high-quality Micro USB cable, it will reduce many problem
 
 ## 相关资源
 
+- [ESP-IDF / ESP Board Manager 板级配置包](extras/heltec_boards/README.md)
 - [WiFi Kit 32](https://resource.heltec.cn/download/WiFi_Kit_32)
 - [WiFi LoRa 32](https://resource.heltec.cn/download/WiFi_LoRa_32)
 - [Wireless Stick](https://resource.heltec.cn/download/Wireless_Stick)

@@ -1,0 +1,5 @@
+board: heltec_wifi_lora_32_v4_r8
+chip: esp32s3
+version: 1.0.0
+description: Heltec WiFi LoRa 32 V4 R8 (V4.3.2) with SSD1306 OLED, SX1262 and optional GNSS
+manufacturer: Heltec Automation

@@ -1,0 +1,5 @@
+board: heltec_wireless_stick_v3
+chip: esp32s3
+version: 1.0.0
+description: "Heltec Wireless Stick V3 with 64 \xD7 32 SSD1306 OLED and SX1262"
+manufacturer: Heltec Automation

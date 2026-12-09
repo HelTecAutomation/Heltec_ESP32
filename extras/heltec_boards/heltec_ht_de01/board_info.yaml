@@ -1,0 +1,5 @@
+board: heltec_ht_de01
+chip: esp32s3
+version: 1.0.0
+description: Heltec HT-DE01 Universal E-Ink Driver with E-Ink SPI, Vext, LED and PRG
+manufacturer: Heltec Automation

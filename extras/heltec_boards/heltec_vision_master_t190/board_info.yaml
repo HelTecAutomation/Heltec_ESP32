@@ -1,0 +1,5 @@
+board: heltec_vision_master_t190
+chip: esp32s3
+version: 1.0.0
+description: Heltec Vision Master T190 with ST7789 TFT and optional SX1262
+manufacturer: Heltec Automation

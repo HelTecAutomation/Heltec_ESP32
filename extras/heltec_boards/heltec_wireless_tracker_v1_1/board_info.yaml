@@ -1,0 +1,5 @@
+board: heltec_wireless_tracker_v1_1
+chip: esp32s3
+version: 1.0.0
+description: Heltec Wireless Tracker V1.1 with ST7735 TFT, SX1262 and GNSS
+manufacturer: Heltec Automation

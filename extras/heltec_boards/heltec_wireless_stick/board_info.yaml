@@ -1,0 +1,5 @@
+board: heltec_wireless_stick
+chip: esp32
+version: 1.0.0
+description: "Heltec Wireless Stick V1 / V2.1 with 64 \xD7 32 SSD1306 OLED and SX1276"
+manufacturer: Heltec Automation

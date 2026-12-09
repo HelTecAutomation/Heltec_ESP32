@@ -1,0 +1,5 @@
+board: heltec_radiocore_rc32
+chip: esp32s3
+version: 1.0.0
+description: Heltec RadioCore RC32 (no RF module) with Vext and PRG
+manufacturer: Heltec Automation

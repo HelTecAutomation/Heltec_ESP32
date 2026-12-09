@@ -1,0 +1,63 @@
+peripherals:
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: gpio_halow_enable
+    type: gpio
+    role: io
+    config:
+      pin: 3
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_adc_enable
+    type: gpio
+    role: io
+    config:
+      pin: 15
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: spi_halow
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 11
+        mosi_io_num: 12
+        miso_io_num: 13
+  - name: gpio_halow_cs
+    type: gpio
+    role: io
+    config:
+      pin: 10
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_halow_reset
+    type: gpio
+    role: io
+    config:
+      pin: 9
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_halow_wake
+    type: gpio
+    role: io
+    config:
+      pin: 8
+      mode: GPIO_MODE_INPUT
+  - name: gpio_halow_busy
+    type: gpio
+    role: io
+    config:
+      pin: 1
+      mode: GPIO_MODE_INPUT
+  - name: gpio_halow_irq
+    type: gpio
+    role: io
+    config:
+      pin: 14
+      mode: GPIO_MODE_INPUT

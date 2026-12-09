@@ -1,0 +1,90 @@
+peripherals:
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: gpio_user
+    type: gpio
+    role: io
+    config:
+      pin: 21
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: gpio_vext
+    type: gpio
+    role: io
+    config:
+      pin: 5
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_tft_enable
+    type: gpio
+    role: io
+    config:
+      pin: 7
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_tft_backlight
+    type: gpio
+    role: io
+    config:
+      pin: 17
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: i2c_quicklink
+    type: i2c
+    role: master
+    config:
+      port: 0
+      pins:
+        sda: 2
+        scl: 1
+      enable_internal_pullup: false
+  - name: spi_lora
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 9
+        mosi_io_num: 10
+        miso_io_num: 11
+  - name: gpio_lora_cs
+    type: gpio
+    role: io
+    config:
+      pin: 8
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_reset
+    type: gpio
+    role: io
+    config:
+      pin: 12
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_busy
+    type: gpio
+    role: io
+    config:
+      pin: 13
+      mode: GPIO_MODE_INPUT
+  - name: gpio_lora_dio1
+    type: gpio
+    role: io
+    config:
+      pin: 14
+      mode: GPIO_MODE_INPUT
+  - name: spi_tft
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI3_HOST
+        sclk_io_num: 38
+        mosi_io_num: 48
+        miso_io_num: -1
+        max_transfer_sz: 25600

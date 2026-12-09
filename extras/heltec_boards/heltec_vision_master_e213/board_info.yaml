@@ -1,0 +1,5 @@
+board: heltec_vision_master_e213
+chip: esp32s3
+version: 1.0.0
+description: Heltec Vision Master E213 with E-Ink SPI and optional SX1262
+manufacturer: Heltec Automation
