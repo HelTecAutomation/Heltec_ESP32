@@ -1,0 +1,5 @@
+board: heltec_wireless_shell_v3
+chip: esp32s3
+version: 1.0.0
+description: Heltec Wireless Shell V3 with SX1262 and Vext
+manufacturer: Heltec Automation

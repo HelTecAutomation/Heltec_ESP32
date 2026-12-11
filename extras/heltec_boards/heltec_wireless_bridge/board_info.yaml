@@ -1,0 +1,5 @@
+board: heltec_wireless_bridge
+chip: esp32
+version: 1.0.0
+description: Heltec Wireless Bridge (V0.2) with SX1276, Vext and three status LEDs
+manufacturer: Heltec Automation

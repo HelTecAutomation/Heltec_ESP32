@@ -1,0 +1,12 @@
+devices:
+  - name: oled_ssd1306
+    type: custom
+    chip: ssd1306
+    config:
+      i2c_addr: 60
+      scl_speed_hz: 100000
+      reset_gpio_num: 16
+      height: 64
+      column_offset: 0
+    peripherals:
+      - name: i2c_oled

@@ -1,0 +1,57 @@
+peripherals:
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 9
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: gpio_vext
+    type: gpio
+    role: io
+    config:
+      pin: 11
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_adc_enable
+    type: gpio
+    role: io
+    config:
+      pin: 5
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: spi_lora
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 21
+        mosi_io_num: 22
+        miso_io_num: 20
+  - name: gpio_lora_cs
+    type: gpio
+    role: io
+    config:
+      pin: 23
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_reset
+    type: gpio
+    role: io
+    config:
+      pin: 8
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_busy
+    type: gpio
+    role: io
+    config:
+      pin: 10
+      mode: GPIO_MODE_INPUT
+  - name: gpio_lora_dio1
+    type: gpio
+    role: io
+    config:
+      pin: 19
+      mode: GPIO_MODE_INPUT

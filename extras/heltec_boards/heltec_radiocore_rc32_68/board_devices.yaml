@@ -1,0 +1,9 @@
+devices:
+  - name: halow_power
+    type: gpio_ctrl
+    config:
+      active_level: 1
+      default_level: 0
+      init_level: 1
+    peripherals:
+      - name: gpio_halow_enable

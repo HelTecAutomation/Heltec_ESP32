@@ -1,0 +1,96 @@
+peripherals:
+  - name: gpio_vext
+    type: gpio
+    role: io
+    config:
+      pin: 36
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: i2c_oled
+    type: i2c
+    role: master
+    init_skip: true
+    config:
+      port: 0
+      pins:
+        sda: 17
+        scl: 18
+      enable_internal_pullup: false
+  - name: gpio_led
+    type: gpio
+    role: io
+    config:
+      pin: 35
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true
+  - name: spi_lora
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 9
+        mosi_io_num: 10
+        miso_io_num: 11
+  - name: gpio_lora_cs
+    type: gpio
+    role: io
+    config:
+      pin: 8
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_reset
+    type: gpio
+    role: io
+    config:
+      pin: 12
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_lora_busy
+    type: gpio
+    role: io
+    config:
+      pin: 13
+      mode: GPIO_MODE_INPUT
+  - name: gpio_lora_dio1
+    type: gpio
+    role: io
+    config:
+      pin: 14
+      mode: GPIO_MODE_INPUT
+  - name: gpio_lora_pa_power
+    type: gpio
+    role: io
+    config:
+      pin: 7
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_gnss_enable
+    type: gpio
+    role: io
+    config:
+      pin: 34
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_gnss_reset
+    type: gpio
+    role: io
+    config:
+      pin: 42
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: uart_gnss
+    type: uart
+    config:
+      uart_num: 1
+      tx_io_num: 38
+      rx_io_num: 39
+      uart_config:
+        baud_rate: 9600

@@ -1,0 +1,32 @@
+peripherals:
+  - name: gpio_vext
+    type: gpio
+    role: io
+    config:
+      pin: 21
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: i2c_oled
+    type: i2c
+    role: master
+    init_skip: true
+    config:
+      port: 0
+      pins:
+        sda: 4
+        scl: 15
+      enable_internal_pullup: false
+  - name: gpio_led
+    type: gpio
+    role: io
+    config:
+      pin: 25
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: gpio_prg
+    type: gpio
+    role: io
+    config:
+      pin: 0
+      mode: GPIO_MODE_INPUT
+      pull_up: true

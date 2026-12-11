@@ -1,0 +1,5 @@
+board: heltec_radiocore_rc32_68
+chip: esp32s3
+version: 1.0.0
+description: Heltec RadioCore RC32-68 with Wi-Fi HaLow SPI and PRG
+manufacturer: Heltec Automation

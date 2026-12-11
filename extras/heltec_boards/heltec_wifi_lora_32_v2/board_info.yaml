@@ -1,0 +1,5 @@
+board: heltec_wifi_lora_32_v2
+chip: esp32
+version: 1.0.0
+description: Heltec WiFi LoRa 32 V2 / V2.1 with SSD1306 OLED and SX1276
+manufacturer: Heltec Automation

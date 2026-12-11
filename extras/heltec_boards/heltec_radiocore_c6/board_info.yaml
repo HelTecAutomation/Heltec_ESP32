@@ -1,0 +1,5 @@
+board: heltec_radiocore_c6
+chip: esp32c6
+version: 1.0.0
+description: Heltec RadioCore RCC6-62 with SX1262, Vext and PRG
+manufacturer: Heltec Automation

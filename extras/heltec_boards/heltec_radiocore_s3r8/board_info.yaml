@@ -1,0 +1,5 @@
+board: heltec_radiocore_s3r8
+chip: esp32s3
+version: 1.0.0
+description: Heltec RadioCore RC32-62 (S3R8) with SX1262, Vext and PRG
+manufacturer: Heltec Automation

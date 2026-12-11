@@ -1,0 +1,5 @@
+board: heltec_wifi_kit_32_v2
+chip: esp32
+version: 1.0.0
+description: Heltec WiFi Kit 32 V2 / V2.1 with SSD1306 OLED and Vext
+manufacturer: Heltec Automation

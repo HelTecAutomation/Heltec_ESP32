@@ -1,0 +1,5 @@
+board: heltec_wireless_stick_lite
+chip: esp32
+version: 1.0.0
+description: Heltec Wireless Stick Lite (ESP32) with SX1276, Vext, LED and PRG
+manufacturer: Heltec Automation

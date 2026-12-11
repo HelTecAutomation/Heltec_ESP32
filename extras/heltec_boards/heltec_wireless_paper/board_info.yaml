@@ -1,0 +1,5 @@
+board: heltec_wireless_paper
+chip: esp32s3
+version: 1.0.0
+description: Heltec Wireless Paper V1.0 / V1.1 with E-Ink SPI and SX1262
+manufacturer: Heltec Automation

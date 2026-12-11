@@ -1,0 +1,5 @@
+board: heltec_vision_master_e290
+chip: esp32s3
+version: 1.0.0
+description: Heltec Vision Master E290 with E-Ink SPI and optional SX1262
+manufacturer: Heltec Automation
